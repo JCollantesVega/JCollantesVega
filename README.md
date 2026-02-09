@@ -9,7 +9,7 @@
 
 <h3 align="left">Conecta conmigo:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/josé antonio collantes vega" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="josé antonio collantes vega" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/jose-antonio-collantes-vega" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="josé antonio collantes vega" height="30" width="40" /></a>
 <a href="https://instagram.com/kupyy.cv__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kupyy.cv__" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/jcollantesvega" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="jcollantesvega" height="30" width="40" /></a>
 </p>
